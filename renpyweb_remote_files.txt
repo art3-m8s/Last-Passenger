@@ -1,0 +1,24 @@
+images/Cabin Hall-Inside train.png
+image 319,571
+images/Game.png
+image 239,246
+images/Gathering Cabin.png
+image 315,232
+images/Main Intro-Starting.png
+image 377,491
+images/Starting and Ending Station.png
+image 382,369
+images/The Sacrificial Stops.png
+image 384,481
+images/Wake up Cabin.png
+image 384,271
+images/heiress.png
+image 411,604
+images/maid.png
+image 400,650
+images/priest.png
+image 356,623
+images/soldier.png
+image 387,664
+images/stranger.png
+image 494,645
